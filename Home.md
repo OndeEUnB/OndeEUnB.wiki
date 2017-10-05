@@ -1,0 +1,31 @@
+# Onde É? UnB
+
+<p align="center">
+<img width="400"src="https://s11.postimg.org/wvguvenmb/Captura_de_tela_de_2017-06-05_17-22-56.png"></a>
+</p>
+
+<p align="justify">Onde É? é um projeto de uma aplicação web desenvolvida por estudantes de Engenharia de Software da UnB, que possui o objetivo de auxiliar a localização de estudantes e visitantes dentro do campus Darcy Ribeiro.
+
+Link de Produção: 
+https://ondeeunb-prod.herokuapp.com/
+
+Link de Desenvolvimento: 
+https://ondeeunb-dev.herokuapp.com/
+
+
+# Equipe
+
+|              **Nome**                |            **__Email__**              |      **GitHub** |
+|:-------------------------------:|:---------------------------:|:---------------------------:| 
+|Eduardo Brasil Martins   |<brasil.eduardo1@gmail.com>| [EduardoBrasil](https://github.com/EduardoBrasil)|
+|Daniel Moura da Silva        |<danmoura17@gmail.com>| [danmoura17](https://github.com/danmoura17) |
+|Rafael dos Santos Rabetti    |<rafael.rabetti@gmail.com> |[rafaelrabetti](https://github.com/rafaelrabetti) |
+|Eduardo Quintino Gomes       | <eduardoqgomes@gmail.com>| [eduqg](https://github.com/eduqg)|
+|Alexandre Torres Kryonidis     |<alexandrekry@gmail.com> |[alexandretk](https://github.com/alexandretk) |
+|Matheus Mello | <mat.mello93@gmail.com>    | [matmello](https://github.com/matmello)|
+|Lucas Soares Souza	|<lucas.soaresouza@gmail.com>|  [lucassoaresouza](https://github.com/lucassoaresouza)| 
+|Stéfane Bogéa de Souza	   |<stefanesouza04@gmail.com>| [stefanesouza](https://github.com/stefanesouza)|
+|Mateus Vieira da Silva Roriz	 |<mateusvroriz6b@gmail.com>|[mateusvroriz](https://github.com/mateusvroriz) |
+|Sannya Santana de Arvelos	|<sannyasantana@gmail.com>| [SannyaArvelos](https://github.com/SannyaArvelos)|
+|Taynara de Jesus Carvalho	|<tayhcarvalho@gmail.com>| [tayh](https://github.com/tayh)|
+|Kairon	Velozo Brito		|  <kairon.vzb@gmail.com>  | [kairon-v](https://github.com/kairon-v) |
