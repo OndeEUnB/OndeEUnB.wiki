@@ -20,7 +20,7 @@
 
 * [_Apresentação R1_](https://docs.google.com/presentation/d/1-qzljjNW0Jf3lcqeNTG32oMbDcenEXfs_M6GxN9p8C8/edit?usp=sharing)
 * [_Apresentação R2_](https://docs.google.com/presentation/d/1ETYM00fVhDwrWngR8x7_bRydvIsv42cmWEeIPfhi4FI/edit?usp=sharing)
-* [_Relatório de Fechamento da Disciplina](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Relatorio-Fechamento-Projeto)
+* [_Relatório de Fechamento da Disciplina_](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Relatorio-Fechamento-Projeto)
 
 ***
 
