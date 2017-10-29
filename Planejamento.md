@@ -30,10 +30,10 @@ O objetivo dessa Sprint é melhorar a documentação do projeto e melhorar códi
 
 #### **Histórias / Resultado**
 
-* [__[H01]__ Update parser](https://github.com/OndeEUnB/2017.1-OndeE-UnB/issues/1) :x: 
-* [__[H02]__ Create manifest](https://github.com/OndeEUnB/2017.1-OndeE-UnB/issues/2) :x: 
-* [__[H03]__ Create licence to fork](https://github.com/OndeEUnB/2017.1-OndeE-UnB/issues/3) :white_check_mark: 
-* [__[H04]__ Fix labels on buildings](https://github.com/OndeEUnB/2017.1-OndeE-UnB/issues/4) :x: 
+* [__[H01]__ Update parser](https://github.com/OndeEUnB/2017.1-OndeE-UnB/issues/1) Sprint 0 - :x: 
+* [__[H02]__ Create manifest](https://github.com/OndeEUnB/2017.1-OndeE-UnB/issues/2) Sprint 0 - :x: 
+* [__[H03]__ Create licence to fork](https://github.com/OndeEUnB/2017.1-OndeE-UnB/issues/3) Sprint 0 -  :white_check_mark: 
+* [__[H04]__ Fix labels on buildings](https://github.com/OndeEUnB/2017.1-OndeE-UnB/issues/4) Sprint 0 -  :x: 
 
 ## 5. Pareamento
 
