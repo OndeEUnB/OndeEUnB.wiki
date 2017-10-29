@@ -28,7 +28,7 @@ O objetivo dessa Sprint é melhorar a documentação do projeto e melhorar códi
 
 ## 4. Sprint Backlog
 
-#### **Histórias**
+#### **Histórias / Resultado**
 
 * [__[H04]__ Remove labels on buildings and rooms](https://github.com/OndeEUnB/OndeEUnB/issues/4) :x: 
 * [__[H08]__ Organizar botoes da tela inicial](https://github.com/OndeEUnB/OndeEUnB/issues/8) :x: 
