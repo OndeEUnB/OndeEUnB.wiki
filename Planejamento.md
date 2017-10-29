@@ -14,8 +14,8 @@
 * **Pontuação da Sprint**
    * Pontos de dívida técnica: 0 pontos
    * Pontos adicionados: 0 pontos
-   * Pontos planejados:  pontos
-   * Pontuação total:  pontos
+   * Pontos planejados:  11 pontos
+   * Pontuação total: 1 pontos
 
 ## 2. Objetivo
 
@@ -30,10 +30,10 @@ O objetivo dessa Sprint é melhorar a documentação do projeto e melhorar códi
 
 #### **Histórias / Resultado**
 
-* [__[H01]__ Update parser - Sprint 0](https://github.com/OndeEUnB/2017.1-OndeE-UnB/issues/1) :x: 
-* [__[H02]__ Create manifest - Sprint 0](https://github.com/OndeEUnB/2017.1-OndeE-UnB/issues/2):x: 
-* [__[H03]__ Create licence to fork - Sprint 0](https://github.com/OndeEUnB/2017.1-OndeE-UnB/issues/3) :white_check_mark: 
-* [__[H04]__ Fix labels on buildings - Sprint 0](https://github.com/OndeEUnB/2017.1-OndeE-UnB/issues/4) :x: 
+* [__[H01]__ Update parser - Sprint 0 ](https://github.com/OndeEUnB/2017.1-OndeE-UnB/issues/1) :x: 
+* [__[H02]__ Create manifest - Sprint 0 ](https://github.com/OndeEUnB/2017.1-OndeE-UnB/issues/2):x: 
+* [__[H03]__ Create licence to fork - Sprint 0 ](https://github.com/OndeEUnB/2017.1-OndeE-UnB/issues/3) :white_check_mark: 
+* [__[H04]__ Fix labels on buildings - Sprint 0 ](https://github.com/OndeEUnB/2017.1-OndeE-UnB/issues/4) :x: 
 
 ## 5. Pareamento
 
