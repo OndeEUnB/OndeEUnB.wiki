@@ -30,4 +30,12 @@ O objetivo dessa Sprint é melhorar a documentação do projeto e melhorar códi
 
 #### **Histórias**
 
-* [__[H01]__ Update parser](https://github.com/OndeEUnB/2017.1-OndeE-UnB/issues/1)
+* [__[H04]__ Remove labels on buildings and rooms](https://github.com/OndeEUnB/OndeEUnB/issues/4) :x: 
+* [__[H08]__ Organizar botoes da tela inicial](https://github.com/OndeEUnB/OndeEUnB/issues/8) :x: 
+* [__[H11]__ Configurar Integração](https://github.com/OndeEUnB/OndeEUnB/issues/11) :x: 
+* [__[H07]__ Slide Menu com React](https://github.com/OndeEUnB/OndeEUnB/issues/7) :x: 
+* [__[H09]__ Refatorar JavaScript carregar prédios](https://github.com/OndeEUnB/OndeEUnB/issues/9) :x: 
+* [__[H04]__ Configurar Integração](https://github.com/OndeEUnB/OndeEUnB/issues/4) :x: 
+* [__[H01]__ Update parser](https://github.com/OndeEUnB/OndeEUnB/issues/1) :white_check_mark:
+* [__[H02]__ Create manifest](https://github.com/OndeEUnB/OndeEUnB/issues/2) :white_check_mark: 
+* [__[H11]__ Configurar Docker](https://github.com/OndeEUnB/OndeEUnB/issues/12) :white_check_mark:
