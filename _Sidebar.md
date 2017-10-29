@@ -13,7 +13,19 @@
 **_Sprint_ 0**
 
 * [Planejamento](https://github.com/OndeEUnB/2017.1-OndeE-UnB/wiki/Planejamento)
-* [Resultados]()
+* [Resultados](https://github.com/OndeEUnB/2017.1-OndeE-UnB/wiki/resultados-sprint0)
+
+
+**_Sprint_ 1**
+
+* [Planejamento](https://github.com/OndeEUnB/2017.1-OndeE-UnB/wiki/planejamento-sprint1)
+* [Resultados](https://github.com/OndeEUnB/2017.1-OndeE-UnB/wiki/resultados-sprint1)
+
+
+**_Sprint_ 2**
+
+* [Planejamento](https://github.com/OndeEUnB/2017.1-OndeE-UnB/wiki/planejamento-sprint2)
+* [Resultados](https://github.com/OndeEUnB/2017.1-OndeE-UnB/wiki/resultados-sprint2)
 
 
 ## Disciplina GPP-MDS
