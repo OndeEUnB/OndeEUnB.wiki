@@ -4,29 +4,15 @@
 ***
 ## Projeto OndeÉ?UnB
 
-* [_Metodologia Aplicada_](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Metodologia-Aplicada)
-
-
+* [_Metodologia Aplicada_](https://github.com/OndeEUnB/OndeEUnB/wiki/Metodologia-do-Projeto)
 
 ## Sprints
 
-**_Sprint_ 0**
+[**_Sprint_ 0**](https://github.com/OndeEUnB/2017.1-OndeE-UnB/wiki/Planejamento)
 
-* [Planejamento](https://github.com/OndeEUnB/2017.1-OndeE-UnB/wiki/Planejamento)
-* [Resultados](https://github.com/OndeEUnB/2017.1-OndeE-UnB/wiki/resultados-sprint0)
+[**_Sprint_ 1**](https://github.com/OndeEUnB/2017.1-OndeE-UnB/wiki/planejamento-sprint1)
 
-
-**_Sprint_ 1**
-
-* [Planejamento](https://github.com/OndeEUnB/2017.1-OndeE-UnB/wiki/planejamento-sprint1)
-* [Resultados](https://github.com/OndeEUnB/2017.1-OndeE-UnB/wiki/resultados-sprint1)
-
-
-**_Sprint_ 2**
-
-* [Planejamento](https://github.com/OndeEUnB/2017.1-OndeE-UnB/wiki/planejamento-sprint2)
-* [Resultados](https://github.com/OndeEUnB/2017.1-OndeE-UnB/wiki/resultados-sprint2)
-
+[**_Sprint_ 2**](https://github.com/OndeEUnB/2017.1-OndeE-UnB/wiki/planejamento-sprint2)
 
 ## Disciplina GPP-MDS
 
