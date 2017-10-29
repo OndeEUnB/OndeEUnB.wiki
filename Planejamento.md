@@ -28,7 +28,7 @@ O objetivo dessa Sprint é melhorar a documentação do projeto e melhorar códi
 
 ## 4. Sprint Backlog
 
-#### **Histórias**
+#### **Histórias / Resultado**
 
 * [__[H01]__ Update parser](https://github.com/OndeEUnB/2017.1-OndeE-UnB/issues/1) :x: 
 * [__[H02]__ Create manifest](https://github.com/OndeEUnB/2017.1-OndeE-UnB/issues/2) :x: 
