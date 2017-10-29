@@ -10,9 +10,11 @@
 
 [**_Sprint_ 0**](https://github.com/OndeEUnB/2017.1-OndeE-UnB/wiki/Planejamento)
 
-[**_Sprint_ 1**](https://github.com/OndeEUnB/2017.1-OndeE-UnB/wiki/planejamento-sprint1)
+[**_Sprint_ 1**](https://github.com/OndeEUnB/OndeEUnB/wiki/Planejamento-Sprint-1)
 
-[**_Sprint_ 2**](https://github.com/OndeEUnB/2017.1-OndeE-UnB/wiki/planejamento-sprint2)
+**_Sprint_ 2**(https://github.com/OndeEUnB/OndeEUnB/wiki/Sprint-2)
+
+**_Sprint_ 3**(https://github.com/OndeEUnB/OndeEUnB/wiki/Sprint-3)
 
 ## Disciplina GPP-MDS
 
