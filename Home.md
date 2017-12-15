@@ -7,7 +7,7 @@
 <p align="justify">Onde É? é um projeto de uma aplicação web desenvolvida por estudantes de Engenharia de Software da UnB, que possui o objetivo de auxiliar a localização de estudantes e visitantes dentro do campus Darcy Ribeiro.
 
 Link de Produção: 
-https://ondeeunb-prod.herokuapp.com/
+https://ondeeunb.herokuapp.com/
 
 Link de Desenvolvimento: 
 https://ondeeunb-dev.herokuapp.com/
