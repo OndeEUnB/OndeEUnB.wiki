@@ -14,6 +14,8 @@
 
 [**_Sprint_ 2**](https://github.com/OndeEUnB/OndeEUnB/wiki/Sprint-2)
 
+[**_Sprint_ 3**](https://github.com/OndeEUnB/OndeEUnB/wiki/Sprint-3)
+
 ## Disciplina GPP-MDS
 
 * [_Apresentação R1_](https://docs.google.com/presentation/d/1-qzljjNW0Jf3lcqeNTG32oMbDcenEXfs_M6GxN9p8C8/edit?usp=sharing)

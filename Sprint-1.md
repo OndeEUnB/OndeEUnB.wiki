@@ -30,11 +30,13 @@ O objetivo dessa Sprint é compensar dívidas da sprint 0 e correções de inter
 
 #### **Histórias / Resultado**
 
-* [__[H01]__ Update parser - Sprint 0](https://github.com/OndeEUnB/OndeEUnB/issues/1) :white_check_mark:
-* [__[H02]__ Create manifest - Sprint 0](https://github.com/OndeEUnB/OndeEUnB/issues/2) :white_check_mark: 
-* [__[H04]__ Remove labels on buildings and rooms - Sprint 1](https://github.com/OndeEUnB/OndeEUnB/issues/4) :x: 
-* [__[H08]__ Organizar botoes da tela inicial - Sprint 1](https://github.com/OndeEUnB/OndeEUnB/issues/8) :x: 
-* [__[H07]__ Slide Menu com React - Sprint 1](https://github.com/OndeEUnB/OndeEUnB/issues/7) :x: 
-* [__[H09]__ Refatorar JavaScript carregar prédios - Sprint 1](https://github.com/OndeEUnB/OndeEUnB/issues/9) :x: 
-* [__[H11]__ Configurar Integração - Sprint 1](https://github.com/OndeEUnB/OndeEUnB/issues/11) :x: 
-* [__[H12]__ Configurar Docker - Sprint 1](https://github.com/OndeEUnB/OndeEUnB/issues/12) :white_check_mark:
+| História | Status |
+|------------------------------------------------------------------|-------|
+| [__[H01]__ Update parser - Sprint 0](https://github.com/OndeEUnB/OndeEUnB/issues/1) | :white_check_mark: |
+| [__[H02]__ Create manifest - Sprint 0](https://github.com/OndeEUnB/OndeEUnB/issues/2) | :white_check_mark: |
+| [__[H04]__ Remove labels on buildings and rooms - Sprint 1](https://github.com/OndeEUnB/OndeEUnB/issues/4) | :x: |
+| [__[H08]__ Organizar botoes da tela inicial - Sprint 1](https://github.com/OndeEUnB/OndeEUnB/issues/8) | :x: |
+| [__[H07]__ Slide Menu com React - Sprint 1](https://github.com/OndeEUnB/OndeEUnB/issues/7) | :x: |
+| [__[H09]__ Refatorar JavaScript carregar prédios - Sprint 1](https://github.com/OndeEUnB/OndeEUnB/issues/9) | :x: |
+| [__[H11]__ Configurar Integração - Sprint 1](https://github.com/OndeEUnB/OndeEUnB/issues/11) | :x: |
+| [__[H12]__ Configurar Docker - Sprint 1](https://github.com/OndeEUnB/OndeEUnB/issues/12) | :white_check_mark: |
