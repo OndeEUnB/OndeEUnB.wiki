@@ -24,12 +24,5 @@
 
 ***
 
-* [Termo de Abertura]()
-* [Documento de Visão]()
-* [Cronograma]()
-* [Plano de Gerenciamento de Projeto]()
-* [Estrutura Analítica do Projeto (EAP)]()
-* [Plano de Gerenciamento de Comunicação]()
-* [Plano de Gerenciamento de Configuração de *Software*]()
 * [Protótipo de Alta Fidelidade](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/Protótipos)
 
